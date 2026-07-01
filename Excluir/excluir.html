@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Excluir funcionário</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="excluir.css">
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@10"></script> 
+</head>
+
+<body>
+    <header>
+        <div class="menuSuperior">
+            <button class="btn"><a href="../Inserir/inserir.html"> INSERIR </a></button>
+            <button class="btn"><a href="../Listar/listar.html"> LISTAR </a></button>
+            <button class="btn"><a href="../Alterar/alterar.html"> ALTERAR </a></button>
+            <button class="btn"><a href="../Excluir/excluir.html"> EXCLUIR </a></button>
+        </div>
+    </header>
+
+    <main>
+        <div class="containerCard">
+            <form id="cadastroForm" novalidate>
+                <h2>EXCLUIR FUNCIONÁRIO</h2>
+                <form id="cadastroForm" novalidate>
+                    <div>
+                        <label>NOME DO FUNCIONÁRIO</label>
+                        <input type="text" id="nome" class="form-control" name="nome" required>
+                    </div>
+
+                    <div class="botaoCadastro">
+                        <button type="button" class="excluir" id="botao" onclick="excluirInformacao()">EXCLUIR</button>
+                    </div>
+                </form>
+            </form>
+        </div>
+    </main>
+
+    <footer>
+        <p>DESENVOLVIDO POR: LETÍCIA FRUET</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

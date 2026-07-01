@@ -1,0 +1,122 @@
+/*MENU DE NAVEGAÇÃO*/
+header, footer {
+    background-color: #D597AD;
+    padding: 30px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+header button {
+    background-color: #D597AD;
+    border: none;
+    padding: 10px;
+}
+
+header a, footer p {
+    color: #FFFFFF;
+    text-decoration: none;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-size: large;
+    font-weight: 500;
+    margin: 10px;
+}
+
+header a:hover {
+    color: rgb(188, 45, 95);
+}
+
+@media only screen and (max-width: 500px) {
+
+    header a, header button {
+        margin: 0;
+        padding: 0;
+        font-size: medium;
+        height: 45px;
+    }
+}
+
+/*CARD*/
+.containerCard {
+    background-color: #f0efefc8;
+    width: 600px;
+    padding: 30px;
+    border-radius: 20px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    margin: 40px auto;
+    display: flex;
+    flex-direction: column;
+}
+
+.containerCard h2 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-weight: 700;
+}
+
+#paginacao {
+    text-align: center;
+}
+
+#paginacao button {
+    background-color: #D597AD;
+    color: #FFFFFF;
+    margin: 10px 5px 0 5px;
+    border: none;
+    display: inline-block;
+    padding: 5px 10px;
+    border-radius: 3px;
+}
+
+#paginacao button:hover {
+    background-color: rgb(188, 45, 95);
+}
+
+/*RESPONSIVIDADE*/
+@media only screen and (max-width: 1024px) {
+    .containerCard {
+        width: 600px;
+    }
+
+    .containerCard input {
+        width: 550px;
+    }
+}
+
+@media only screen and (max-width: 730px) {
+    .containerCard {
+        width: 450px;
+    }
+
+    .containerCard h2 {
+        font-size: larger;
+        padding-bottom: 10px;
+    }
+
+    .containerCard label {
+        font-size: medium;
+    }
+
+    .containerCard input {
+        width: 400px;
+    }
+}
+
+@media only screen and (max-width: 550px) {
+    .containerCard {
+        width: 330px;
+    }
+
+    .containerCard h2 {
+        font-size: medium;
+    }
+
+    .containerCard label {
+        font-size: small;
+    }
+
+    .containerCard input {
+        width: 300px;
+    }
+}
